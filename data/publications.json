@@ -1038,5 +1038,42 @@
       "website": "https://cnai.epfl.ch/prompting-mammalps/"
     },
     "featured": false
+  },
+  {
+    "id": "soma-a-benchmark-for-fine-grained-2026",
+    "title": "SOMA: A Benchmark for Fine-Grained Egocentric Behavior and Body-Motion Understanding",
+    "authors": [
+      "M Tashkovska",
+      "N Ouerghemi",
+      "H Qi",
+      "A Mathis"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint arXiv:2610.36384",
+    "type": "preprint",
+    "tags": [],
+    "links": {},
+    "featured": false
+  },
+  {
+    "id": "myochallenge-2025-benchmark-design-competition",
+    "title": "MyoChallenge 2025: Benchmark Design, Competition Results, and Lessons for Human Athletic Intelligence",
+    "authors": [
+      "C Wang",
+      "CK Tan",
+      "BK Hodossy",
+      "S Lyu",
+      "J Guo",
+      "W Zhao",
+      "H Liu",
+      "C Li",
+      "..."
+    ],
+    "year": 0,
+    "venue": "The Fortieth Annual Conference on Neural Information Processing Systems …",
+    "type": "conference",
+    "tags": [],
+    "links": {},
+    "featured": false
   }
 ]
